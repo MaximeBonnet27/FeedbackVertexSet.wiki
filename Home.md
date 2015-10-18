@@ -1,0 +1,20 @@
+Bienvenue dans le wiki du projet **Feedback Vertex Set** !  
+Cette page contient les informations nécessaires pour vous permettre d'utiliser l'algorithme implémenté. Elle fournit également des informations supplémentaires sur les performances de l'implémentation (test, _benchmarks_, historique de développement ...).
+
+## Introduction : Détails sur l'implémentation
+
+Le but premier de ce projet est d'implémenter un algorithme de recherche du [**Feedback Vertex Set**](https://en.wikipedia.org/wiki/Feedback_vertex_set) de taille minimum d'un graphe donné. Sachant que ce problème est NP-complet, on cherche ici une approximation de la solution optimale. Pour cela, on se base sur [l'article de Bafna, Berman et Fujito](https://www-apr.lip6.fr/~buixuan/files/aaga2015/FVS/vfs_bafna.pdf). Dans celui-ci, les auteurs proposent un algorithme _2-approximation_, c'est-à-dire que dans le pire des cas, la solution renvoyée est deux fois plus grande que la solution optimale. Ils assurent que cet algorithme est le premier pouvant assurer une telle performance.
+
+## Exemples
+
+## Utilisation
+
+
+### Ligne de commande
+
+### GUI 
+
+## Benchmarks
+
+## Historique de développement
+
