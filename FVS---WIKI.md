@@ -7,12 +7,24 @@ Le but premier de ce projet est d'implémenter un algorithme de recherche du [**
 
 ## Exemples
 
+Cet exemple utilise la bibliothèque __supportGUI.jar__ de B-M. Bui Xuan pour afficher les graphes obtenus.  
+Graphe initial : 
+
+Après application de l'algorithme :
+
+
 ## Utilisation
+
+Le projet utilise le système de build _Ant_. Les commandes disponibles sont donc affichées dans le fichier **build.xml**.  
 
 
 ### Ligne de commande
 
 ### GUI 
+
+Pour lancer l'interface graphique mise à disposition par la librairie _supportGUI.jar_, utilisez la commande  
+    ant run
+La fenêtre s'affiche ensuite avec le graphe, et il vous suffit de suivre les indications à l'écran : taper **c** pour lancer l'algorithme, **r** pour rafraichir le nuage de points. On peut également se déplacer dans le plan grâce aux touches de déplacements à la Vim.  
 
 ## Benchmarks
 
