@@ -7,7 +7,7 @@ Cette page contient les informations nécessaires pour vous permettre d'utiliser
 * [Exemple](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Exemple)
 * [Utilisation](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Utilisation)
 * Tests & Benchmarks
-* Historique 
+* [Historique](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Historique) 
 
 ## Introduction : Détails sur l'implémentation
 
