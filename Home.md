@@ -5,7 +5,7 @@ Cette page contient les informations nécessaires pour vous permettre d'utiliser
 ## Index du wiki
 
 * [Exemple](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Exemple)
-* Utilisation
+* [Utilisation](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Utilisation)
 * Tests & Benchmarks
 * Historique 
 
