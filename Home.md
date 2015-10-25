@@ -1,12 +1,11 @@
 Bienvenue dans le wiki du projet **Feedback Vertex Set** !  
 ***  
-Cette page contient les informations nécessaires pour vous permettre d'utiliser l'algorithme implémenté. Elle fournit également des informations supplémentaires sur les performances de l'implémentation (test, _benchmarks_, historique de développement ...).
+Cette page contient les informations nécessaires pour vous permettre d'utiliser l'algorithme implémenté. Elle fournit également des informations supplémentaires sur l'implémentation (exemples , historique de développement ...).
 
 ## Index du wiki
 
 * [Exemple](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Exemple)
 * [Utilisation](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Utilisation)
-* Tests & Benchmarks
 * [Historique](https://github.com/MaximeBonnet27/FeedbackVertexSet/wiki/Historique) 
 
 ## Introduction : Détails sur l'implémentation
