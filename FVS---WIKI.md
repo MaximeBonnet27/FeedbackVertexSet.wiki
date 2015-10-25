@@ -6,14 +6,9 @@ Cette page contient les informations nécessaires pour vous permettre d'utiliser
 
 Le but premier de ce projet est d'implémenter un algorithme de recherche du [**Feedback Vertex Set**](https://en.wikipedia.org/wiki/Feedback_vertex_set) de taille minimum d'un graphe donné. Sachant que ce problème est NP-complet, on cherche ici une approximation de la solution optimale. Pour cela, on se base sur [l'article de Bafna, Berman et Fujito](https://www-apr.lip6.fr/~buixuan/files/aaga2015/FVS/vfs_bafna.pdf). Dans celui-ci, les auteurs proposent un algorithme _2-approximation_, c'est-à-dire que dans le pire des cas, la solution renvoyée est deux fois plus grande que la solution optimale. Ils assurent que cet algorithme est le premier pouvant assurer une telle performance.
 
-## Exemples
+## Auteurs 
 
-Cet exemple utilise la bibliothèque __supportGUI.jar__ de B-M. Bui Xuan pour afficher les graphes obtenus.  
-**Graphe initial** :  
-![_imageAvant_](http://imgur.com/SHwXpJH.png)  
-
-**Après application de l'algorithme** :  
-![_imageApres_](http://imgur.com/DtRfEv7.png)  
+Rania Flissate et Maxime Bonnet.
 
 ## Utilisation
 
